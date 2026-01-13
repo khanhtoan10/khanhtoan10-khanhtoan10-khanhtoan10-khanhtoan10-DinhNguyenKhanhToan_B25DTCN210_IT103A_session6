@@ -1,0 +1,43 @@
+.header {
+    background-color: #ccfbf1;
+    text-align: center;
+    color: #2d766e;
+}
+
+.menu {
+    background-color: #e0f2fe;
+    text-align: center;
+    margin: 30px;
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #0369a1;
+    font-weight: bold;
+}
+
+.chun:hover{
+     background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+
+    margin-top: 20px;
+}
+
+.thead{
+    text-align: center;
+    height: 60px;
+    background-color: #bae6fd;
+}
+
+.tbody:hover{
+    background-color: #e0f2fe;
+    cursor: pointer;
+}
